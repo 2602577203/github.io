@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+    <!-- Replace the content tag with appropriate information -->
+    <meta name="description" content="DESCRIPTION META TAG">
+    <meta property="og:title" content="SOCIAL MEDIA TITLE TAG"/>
+    <meta property="og:description" content="SOCIAL MEDIA DESCRIPTION TAG TAG"/>
+    <meta property="og:url" content="URL OF THE WEBSITE"/>
+    <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+    <meta property="og:image" content="static/image/your_banner_image.png"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+
+
+    <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG">
+    <meta name="twitter:description" content="TWITTER BANNER DESCRIPTION META TAG">
+    <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+    <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Keywords for your paper to be indexed by-->
+    <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <title>STDFNet</title>
+    <!--  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">-->
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="static/css/bulma.min.css">
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="static/css/index.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+    <script defer src="static/js/fontawesome.all.min.js"></script>
+    <script src="static/js/bulma-carousel.min.js"></script>
+    <script src="static/js/bulma-slider.min.js"></script>
+    <script src="static/js/index.js"></script>
+
+    <style>
+        * {
+            user-select: text; /* 允许所有元素的文本被选中 */
+            caret-color: transparent; /* 隐藏文本光标 */
+        }
+
+        /*.slider-page {*/
+        /*    user-select: none;*/
+        /*    pointer-events: auto;*/
+        /*}*/
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-body">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered">
+                <div class="column has-text-centered">
+                    <h1 class="title is-2 publication-title">Spatio-temporal Template based Discriminative Fusion Network for RGBT Tracking</h1>
+                    <div class="is-size-5 publication-authors">
+                        <!-- Paper authors -->
+                        <!-- <span class="author-block">
+                <span>Zhaodong Ding</span>,</span>
+                        <span class="author-block">
+                  <span>Chenglong Li</span><sup>†</sup>,</span>
+                        <span class="author-block">
+                    <span>Tao Wang</span></sup>,</span>
+                        </span>
+                        <span class="author-block">
+                            <span>Futian Wang</span>
+                        </span>
+                    </div>
+
+                    <div class="is-size-5 publication-authors">
+                        <div>
+                        <span class="author-block">Anhui University</span> </div>
+                        <span class="eql-cntrb"><small><sup>†</sup>Corresponding Author</small></span>
+                    </div> -->
+
+                    <!-- <div class="column has-text-centered" style="user-select: none; pointer-events: auto;">
+                        <div class="publication-links"> -->
+                            <!-- Arxiv PDF link -->
+                            <!-- <span class="link-block">
+                        <a href="javascript:void(0);"
+                           class="external-link button is-normal is-rounded is-dark">
+                        <span class="icon">
+                          <i class="fas fa-file-pdf"></i>
+                        </span>
+                        <span>Paper</span>
+                      </a>
+                    </span> -->
+
+                            <!-- Github link -->
+                            <span class="link-block">
+                    <a href="https://github.com/2602577203/STDFNet"
+                       class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span>
+                            <!-- ArXiv abstract Link -->
+                            <!--                <span class="link-block">-->
+                            <!--                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"-->
+                            <!--                  class="external-link button is-normal is-rounded is-dark">-->
+                            <!--                  <span class="icon">-->
+                            <!--                    <i class="ai ai-arxiv"></i>-->
+                            <!--                  </span>-->
+                            <!--                  <span>arXiv</span>-->
+                            <!--                </a>-->
+                            <!--              </span>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Teaser video-->
+<section class="hero teaser">
+    <div class="container is-max-desktop">
+        <div class="hero-body">
+            <video poster="" id="tree" autoplay controls muted loop height="100%">
+                <!-- Your video here -->
+                <source src="static/videos/video.mp4"
+                        type="video/mp4">
+            </video>
+                <div class="level-set has-text-centered">
+                    <p>
+                    Compared with other advanced trackers, our method exhibits stronger robustness against background noise.
+                </div>
+<!--            <h2 class="subtitle has-text-centered"></h2>-->
+        </div>
+    </div>
+</section>
+<!-- End teaser video-->
+
+<!-- Paper abstract -->
+<section class="section hero is-light">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-four-fifths">
+                <h2 class="title is-3">Abstract</h2>
+                <div class="content has-text-justified">
+                    <p>
+                        Existing RGBT tracking methods usually focus on effectively leveraging the complementary information from both visible light (RGB) and thermal infrared (TIR) modalities to improve tracking performance. However, these methods usually overlook the severe interference of background noise in both target feature extraction and multi-modal fusion, which limits improvements in tracking performance. To tackle these issues, we propose a Spatio-temporal Template Discriminative Fusion Network (STDFNet). It achieves more effective multi-modal fusion by separately exploiting correlations between refined dynamic target/background features and search region features, which simultaneously enhances target features and suppresses background noise. Specifically, we design a discriminative multi-modal fusion module that first calculates the correlation between search region features and both target/background dynamic features. Then, it uses the correlation to suppress the background noise interference in multi-modal fusion, thereby driving the model to pay more attention to the target. In addition, to suppress the background noise interference during the propagation of spatio-temporal information, we design a multi-modal spatio-temporal information propagator. By propagating background spatio-temporal tokens and target spatio-temporal tokens to suppress background noise and enhance target features, it can effectively mitigate the impact of background noise during the propagation of spatio-temporal information, thereby retaining more information related to the target. Experimental results on four public RGBT tracking datasets effectively demonstrate that the proposed method outperforms existing mainstream RGBT tracking approaches.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End paper abstract -->
+
+<section class="section hero is-small">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column is-full">
+                <div class="content has-text-centered">
+                    <h2 class="title is-3">Framework</h2>
+                    <img src="static/images/pipeline.png" alt="Normal and Anomalous Representations"
+                         class="center-image">
+                    <div class="level-set has-text-justified">
+                        <p>
+                        The overall framework of our method. 
+                        Firstly, RGB and TIR images are embedded as tokens. Then, we input the templates into the Channel Attention Fusion Module (CAFM) to generate fused template and feed it along with other tokens into the ViT blocks for joint-feature extraction and relationship modeling, we add the fused template to each other between the two branches after every block to maintain the consistency of the fused template. We intersperse the Discriminative Multi-modal Fusion Module (DMFM) within blocks to dynamically enhance the target and suppress the background. Finally, after the ultimate modality fusion through the Target Guided Fusion Module (TGMF), we feed the features into the head to obtain the result. During the inference phase, we feed the result into the Multi-Modal Spatio-temporal Information Propagator (MSIP) to propagate spatio-temporal information for subsequent tracking.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section hero is-small">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column is-full">
+                <div class="content has-text-centered">
+                    <h2 class="title is-3">Main Reults</h2>
+                    <img src="static/images/results.png" alt="Normal and Anomalous Representations"
+                         class="center-image">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section hero is-small">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column is-full">
+                <div class="content has-text-centered">
+                    <h2 class="title is-3"> Attribute-based Performance</h2>
+                    <img width="70%" src="static/images/attr.png" alt="Normal and Anomalous Representations"
+                         class="center-image">
+                    <div class="level-set has-text-justified">
+                        <p>
+                            The LasHeR dataset is divided into multiple subsets by challenge categories, including motion blur (MB), partial/total/hyaline occlusion (PO/TO/HO), illumination variations (LI/HI/AIV), thermal crossover (TC), low resolution (LR), background clutter (BC), fast motion (FM), similar appearance (SA), camera movement (CM), frame loss (FL), target disappearance (NO/OV), and geometric variations (DEF/SV/ARC). As shown in Fig. \ref{challenge}, compared with the other four state-of-the-art trackers, our STDFNet achieves the best performance in most challenges.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="section hero is-small">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered">
+            <div class="column is-full">
+                <div class="content has-text-centered">
+                    <h2 class="title is-3">Visualization</h2>
+                    <img src="static/images/vis.png" alt="Normal and Anomalous Representations"
+                         class="center-image">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Video carousel -->
+<!--<section class="hero is-small">-->
+<!--  <div class="hero-body">-->
+<!--    <div class="container">-->
+<!--      <h2 class="title is-3">Another Carousel</h2>-->
+<!--      <div id="results-carousel" class="carousel results-carousel">-->
+<!--        <div class="item item-video1">-->
+<!--          <video poster="" id="video1" autoplay controls muted loop height="100%">-->
+<!--            &lt;!&ndash; Your video file here &ndash;&gt;-->
+<!--            <source src="static/videos/carousel1.mp4"-->
+<!--            type="video/mp4">-->
+<!--          </video>-->
+<!--        </div>-->
+<!--        <div class="item item-video2">-->
+<!--          <video poster="" id="video2" autoplay controls muted loop height="100%">-->
+<!--            &lt;!&ndash; Your video file here &ndash;&gt;-->
+<!--            <source src="static/videos/carousel2.mp4"-->
+<!--            type="video/mp4">-->
+<!--          </video>-->
+<!--        </div>-->
+<!--        <div class="item item-video3">-->
+<!--          <video poster="" id="video3" autoplay controls muted loop height="100%">\-->
+<!--            &lt;!&ndash; Your video file here &ndash;&gt;-->
+<!--            <source src="static/videos/carousel3.mp4"-->
+<!--            type="video/mp4">-->
+<!--          </video>-->
+<!--        </div>-->
+<!--      </div>-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</section>-->
+<!-- End video carousel -->
+
+
+<!-- Paper poster -->
+<!--<section class="hero is-small is-light">-->
+<!--  <div class="hero-body">-->
+<!--    <div class="container">-->
+<!--      <h2 class="title">Poster</h2>-->
+
+<!--      <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">-->
+<!--          </iframe>-->
+<!--        -->
+<!--      </div>-->
+<!--    </div>-->
+<!--  </section>-->
+<!--End paper poster -->
+
+
+<!--BibTex citation -->
+<!-- <section class="section is-light" id="BibTeX">
+    <div class="container is-max-desktop content">
+        <h2 class="title">BibTeX</h2>
+        <pre><code>
+    @inproceedings{shao2025pura,
+        title={PURA: Parameter Update-Recovery Test-Time Adaption for RGB-T Tracking},
+        author={Shao, Zekai and Hu, Yufan and Fan, Bin and Liu, Hongmin},
+        booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},
+        pages={22089--22098},
+        year={2025}
+    }
+      </code></pre>
+    </div>
+</section> -->
+<!--End BibTex citation -->
+
+
+<section class="section hero is-light">
+    <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-four-fifths">
+                <div class="content">
+                    <p>
+                        This page was built using the <a style="color: #209cee;"
+                                                         href="https://github.com/eliahuhorwitz/Academic-project-page-template"
+                                                         target="_blank">Academic
+                        Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io"
+                                                                                target="_blank">Nerfies</a> project
+                        page.
+                        <br>This website is licensed under a <a style="color: #209cee;" rel="license"
+                                                                href="http://creativecommons.org/licenses/by-sa/4.0/"
+                                                                target="_blank">Creative
+                        Commons Attribution-ShareAlike 4.0 International License</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!--<footer class="footer">-->
+<!--    <div class="container">-->
+<!--        <div class="columns is-centered has-text-centered">-->
+<!--            <div class="column is-8">-->
+<!--                <div class="content has-text-justified">-->
+<!--                    <p>-->
+<!--                        This page was built using the <a-->
+<!--                            href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic-->
+<!--                        Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io"-->
+<!--                                                                                target="_blank">Nerfies</a> project-->
+<!--                        page.-->
+<!--                        <br>This website is licensed under a <a rel="license"-->
+<!--                                                                href="http://creativecommons.org/licenses/by-sa/4.0/"-->
+<!--                                                                target="_blank">Creative-->
+<!--                        Commons Attribution-ShareAlike 4.0 International License</a>.-->
+<!--                    </p>-->
+
+<!--                </div>-->
+<!--            </div>-->
+<!--        </div>-->
+<!--    </div>-->
+<!--</footer>-->
+
+</body>
+</html>
+
+
